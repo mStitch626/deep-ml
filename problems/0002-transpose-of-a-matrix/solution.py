@@ -13,7 +13,6 @@ def transpose_matrix(a: list[list[int|float]]) -> list[list[int|float]]:
     aT=[]
     for i in range(m):
         rowT = []
-        j = 0
         for row in a:
             rowT.append(row[i])
         aT.append(rowT)
