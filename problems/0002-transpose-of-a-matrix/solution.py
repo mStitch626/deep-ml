@@ -9,7 +9,7 @@ def transpose_matrix(a: list[list[int|float]]) -> list[list[int|float]]:
         The transposed matrix of shape (n, m)
     """
     # Your code here
-    n, m = len(a), len(a[0])
+    m = len(a[0])
     aT=[]
     for i in range(m):
         rowT = []
