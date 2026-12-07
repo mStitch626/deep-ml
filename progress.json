@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:22:35.887Z",
+  "generated_at": "2026-12-07T00:01:42.535Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -244,6 +244,19 @@
       "path": "math/0025-kl-divergence",
       "first_solved_at": "2026-12-06T23:22:35.107Z",
       "last_pushed_at": "2026-12-06T23:22:35.107Z"
+    },
+    "intuition:how-surprising": {
+      "kind": "intuition",
+      "id": "how-surprising",
+      "title": "How surprising?",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/how-surprising",
+      "path": "intuition/how-surprising-how-surprising",
+      "first_solved_at": "2026-12-07T00:01:41.201Z",
+      "last_pushed_at": "2026-12-07T00:01:41.201Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
