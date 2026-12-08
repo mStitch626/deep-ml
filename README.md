@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**24** solved · 13 problems · 0 labs · 8 math · 3 intuition
+**25** solved · 13 problems · 0 labs · 8 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -46,6 +46,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How confused is the model?](https://www.deep-ml.com/intuition/how-confused) | easy | 2026-12-08 | [solution](intuition/how-confused-how-confused-is-the-model) |
 | [How surprising?](https://www.deep-ml.com/intuition/how-surprising) | easy | 2026-12-07 | [solution](intuition/how-surprising-how-surprising) |
 | [Planning for the wrong world](https://www.deep-ml.com/intuition/wrong-world) | easy | 2026-12-08 | [solution](intuition/wrong-world-planning-for-the-wrong-world) |
+| [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-08 | [solution](intuition/the-shadow-the-shadow) |
 
 ---
 
