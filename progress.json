@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:52:33.308Z",
+  "generated_at": "2026-12-09T15:02:23.654Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -344,6 +344,17 @@
       "path": "math/0011-determinants-and-trace",
       "first_solved_at": "2026-12-09T14:52:32.277Z",
       "last_pushed_at": "2026-12-09T14:52:32.277Z"
+    },
+    "math:16": {
+      "kind": "math",
+      "id": "16",
+      "title": "Eigendecomposition and SVD",
+      "difficulty": "hard",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/16",
+      "path": "math/0016-eigendecomposition-and-svd",
+      "first_solved_at": "2026-12-09T15:02:22.437Z",
+      "last_pushed_at": "2026-12-09T15:02:22.437Z"
     }
   }
 }
