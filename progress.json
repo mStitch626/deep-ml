@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:02:23.654Z",
+  "generated_at": "2026-12-09T15:27:57.952Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -355,6 +355,17 @@
       "path": "math/0016-eigendecomposition-and-svd",
       "first_solved_at": "2026-12-09T15:02:22.437Z",
       "last_pushed_at": "2026-12-09T15:02:22.437Z"
+    },
+    "math:2": {
+      "kind": "math",
+      "id": "2",
+      "title": "Multivariate Calculus",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/2",
+      "path": "math/0002-multivariate-calculus",
+      "first_solved_at": "2026-12-09T15:27:56.867Z",
+      "last_pushed_at": "2026-12-09T15:27:56.867Z"
     }
   }
 }
